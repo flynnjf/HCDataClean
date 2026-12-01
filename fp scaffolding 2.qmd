@@ -5,19 +5,41 @@ format: typst
 editor: visual
 ---
 
+**Final Project - Scaffolding Assignment 2**:
+
 **Part 1 - General Qs**:
 
 1\. What is your research question for this project? 
 
-What types of people are offenders or perpetrators crimes, and what types of hate crimes are most common?
+What factors influence the reporting of hate crimes?
 
 2\. What dataset did you decide to use? Provide a brief description of the data and where you found it
 
+United States Department of Justice. Federal Bureau of Investigation. Uniform Crime Reporting Program Data: Hate Crime Data (Record-Type Files), United States, 2024. Inter-university Consortium for Political and Social Research.
+
+<https://www.icpsr.umich.edu/web/NACJD/studies/39663/versions/V1#>
+
+Located from Nat’l Institute of Justice Database
+
 3\. What primary dependent variable(s) did you decide to use? Provide a brief description of what the variable is and how it is measured
+
+“Count” of hate crimes per city/county/region - Numeric
+
+Victim Type/Number of Victims - Numeric
+
+Victim Type (Individual, Business i.e. graffiti) - Categorical 
 
 4\. What are primary independent variables you decided to use? Provide a brief description of what the variable is and how it is measured
 
+Bias Motivation - Categorical: race/religion/gender, etc.
+
+Race of Offender - Categorical: White Non-Hispanic, White Hispanic, Black, Asian, Other
+
+Population of City/County/Locale - Numeric
+
 5\. Write at least 1 empirically testable hypothesis 
+
+Are religion based hate crimes more common than racial or identity-based hate crimes? 
 
 **Part 2 - Descriptive Data Qs**:
 
@@ -26,6 +48,18 @@ What types of people are offenders or perpetrators crimes, and what types of hat
 - What are the means and how much variability is there for your key variables?
 
 - Hint: Either \`summary(dataset_name)\`, \`skim(dataset_name)\`, or \`get_summary_stats(datasest_name, type=("full")) work well for this
+
+```{r}
+load("C:/Users/flynn/OneDrive/OneDrive/603/HateCrimeReporting_ICPSR_39663-V1/ICPSR_39663/DS0002/39663-0002-Data.rda")
+
+ICPSR2 <- da39663.0002
+
+summary(ICPSR2$BIASMO1) #No mean, categorical
+skim(ICPSR2)
+unique(ICPSR2$BIASMO1)
+```
+
+Seeing 34 different BIASMO categories, needs collapsing by all race/all religion/all sexuality for brevity
 
 2.  For each continuous variable, create a histogram that shows each variable’s distribution
 
