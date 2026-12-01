@@ -1,0 +1,36 @@
+---
+title: "FaturFP2"
+author: "Flynn Fatur"
+format: typst
+editor: visual
+---
+
+**Part 1 - General Qs**:
+
+1\. What is your research question for this project? 
+
+What types of people are offenders or perpetrators crimes, and what types of hate crimes are most common?
+
+2\. What dataset did you decide to use? Provide a brief description of the data and where you found it
+
+3\. What primary dependent variable(s) did you decide to use? Provide a brief description of what the variable is and how it is measured
+
+4\. What are primary independent variables you decided to use? Provide a brief description of what the variable is and how it is measured
+
+5\. Write at least 1 empirically testable hypothesis 
+
+**Part 2 - Descriptive Data Qs**:
+
+1\. For all variables listed in Part 1 - both DV and IVs - create a summary of the values including mean, standard deviation and observation counts 
+
+- What are the means and how much variability is there for your key variables?
+
+- Hint: Either \`summary(dataset_name)\`, \`skim(dataset_name)\`, or \`get_summary_stats(datasest_name, type=("full")) work well for this
+
+2.  For each continuous variable, create a histogram that shows each variable’s distribution
+
+- Talk about what you see
+
+ 3. For each discrete variable, run a frequency that shows the number of times each individual option is selected
+
+- Talk about what you see including which of the discrete variables are ordered and which are not unordered (i.e. categorical like religious identity, employment type, etc.)
